@@ -1,1 +1,1 @@
-# Moss Studio. The AdMob publisher line goes here once ads go live.
+google.com, pub-9314696707498511, DIRECT, f08c47fec0942fa0
